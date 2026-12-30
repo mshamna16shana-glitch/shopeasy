@@ -1,8 +1,10 @@
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
+import 'package:flutter/foundation.dart';
 
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
-    return web;
+    if (kIsWeb) return web;
+    return android;
   }
 
   static const FirebaseOptions web = FirebaseOptions(
@@ -11,6 +13,14 @@ class DefaultFirebaseOptions {
     messagingSenderId: '302941585705',
     projectId: 'shopeasy-c8b42',
     authDomain: 'shopeasy-c8b42.firebaseapp.com',
+    storageBucket: 'shopeasy-c8b42.firebasestorage.app',
+  );
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyCfTVQT185LcOKE_bHS6Ez-hayIUsDey_g',
+    appId: '1:302941585705:android:e39b7c6f2b1a278b787738',
+    messagingSenderId: '302941585705',
+    projectId: 'shopeasy-c8b42',
     storageBucket: 'shopeasy-c8b42.firebasestorage.app',
   );
 }
