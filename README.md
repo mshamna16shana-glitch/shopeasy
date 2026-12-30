@@ -1,17 +1,24 @@
-# shopeasy
+# ShopEasy
 
-A new Flutter project.
+ShopEasy is a Flutter e-commerce shopping app.
 
-## Getting Started
+## Features
+- User Authentication (Login / Signup)
+- Product listing with category filtering and search
+- Shopping cart
+- Local notifications
+- Offline data sync
 
-This project is a starting point for a Flutter application.
+## Demo Video
+[Watch Demo Video](PASTE_YOUR_DEMO_VIDEO_LINK_HERE)
 
-A few resources to get you started if this is your first Flutter project:
+## Download APK
+[Download ShopEasy v1.0 APK](https://github.com/mshamna16shana-glitch/shopeasy/releases/tag/v1.0)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Setup Instructions
+1. Clone this repository
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- Flutter & Dart
